@@ -1,0 +1,23 @@
+name: command_it_flutter
+description: DartNative widget bindings (CommandBuilder and CommandResult.toWidget) for command_it, drop-in compatible with Flutter's command_it_flutter.
+version: 1.0.0
+homepage: https://github.com/flutter-it-dartnative/command_it_flutter
+repository: https://github.com/flutter-it-dartnative/command_it_flutter
+funding:
+  - https://github.com/sponsors/escamoteur/
+
+environment:
+  sdk: "^3.10.0"
+
+topics:
+  - dartnative
+  - state-management
+  - command-pattern
+
+dependencies:
+  command_it: ^10.0.0
+  dartnative: ^1.0.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
